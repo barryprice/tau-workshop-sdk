@@ -10,7 +10,7 @@
       "customType": "regex",
       "managerFilePatterns": ["/^VERSION$/"],
       "matchStrings": ["(?<currentValue>[0-9.]+)"],
-      "depNameTemplate": "tau-ai",
+      "depNameTemplate": "tau",
       "datasourceTemplate": "pypi",
       "versioningTemplate": "semver"
     }
@@ -18,7 +18,7 @@
   "baseBranchPatterns": ["latest"],
   "packageRules": [
     {
-      "matchPackageNames": ["tau-ai"],
+      "matchPackageNames": ["tau"],
       "matchBaseBranches": ["latest"],
       "minimumReleaseAge": "3 days",
       "automerge": true,

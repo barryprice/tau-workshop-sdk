@@ -32,7 +32,7 @@ parts:
       VERSION=$(cat "$CRAFT_PROJECT_DIR/VERSION")
       craftctl set version="$VERSION"
     override-build: |
-      pip3 install "tau-ai==$(cat "$CRAFT_PROJECT_DIR/VERSION")" \
+      pip3 install "tau==$(cat "$CRAFT_PROJECT_DIR/VERSION")" \
         --prefix "$CRAFT_PART_INSTALL" \
         --ignore-installed
       # Debian/Ubuntu pip routes --prefix output through a local/ subdirectory

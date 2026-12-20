@@ -116,5 +116,5 @@ are welcome!
 
 The SDK scripts in this repository are copyright their respective contributors.
 
-Tau (`tau-ai`) is released under the
+Tau (`tau`) is released under the
 [MIT License](https://github.com/huggingface/tau/blob/main/LICENSE).
